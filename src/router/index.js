@@ -9,6 +9,8 @@ import Contact from '../pages/Contact.vue'
 import FAQ from '../pages/FAQ.vue'
 import Cart from '../pages/Cart.vue'
 import Orders from '../pages/Orders.vue'
+import AboutMe from '../pages/AboutMe.vue'
+
 
 const routes = [
   { path: '/', component: Home },
@@ -19,6 +21,7 @@ const routes = [
   { path: '/faq', component: FAQ },
   { path: '/cart', component: Cart },
   { path: '/orders', component: Orders },
+  { path: '/AboutMe', component: AboutMe },
 ]
 
 const router = createRouter({

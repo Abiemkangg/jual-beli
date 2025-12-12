@@ -130,6 +130,7 @@ const navLinks = [
   { name: 'Contact', path: '/contact' },
   { name: 'FaQ', path: '/faq' },
   { name: 'Orders', path: '/orders' },
+  { name: 'AboutMe', path: '/AboutMe' },
 ]
 
 // Update cart count

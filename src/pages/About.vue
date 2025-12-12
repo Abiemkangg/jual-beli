@@ -129,7 +129,7 @@
       </div>
     </section>
 
-    <!-- SERTIFIKASI & PENGHARGAAN -->
+    -- SERTIFIKASI --
     <section class="py-16 bg-[#0F2A5F] text-white">
       <div class="container mx-auto px-6 text-center">
         <div
@@ -145,17 +145,9 @@
         </p>
 
         <div class="flex flex-wrap justify-center gap-6">
-          <div class="bg-white/10 backdrop-blur-sm px-8 py-4 rounded-2xl border border-white/20">
-            <p class="font-semibold text-lg">Sertifikat Halal MUI</p>
-          </div>
+         
           <div class="bg-white/10 backdrop-blur-sm px-8 py-4 rounded-2xl border border-white/20">
             <p class="font-semibold text-lg">BPOM Certified</p>
-          </div>
-          <div class="bg-white/10 backdrop-blur-sm px-8 py-4 rounded-2xl border border-white/20">
-            <p class="font-semibold text-lg">ISO 22000</p>
-          </div>
-          <div class="bg-white/10 backdrop-blur-sm px-8 py-4 rounded-2xl border border-white/20">
-            <p class="font-semibold text-lg">HACCP</p>
           </div>
         </div>
       </div>

@@ -191,7 +191,7 @@ const searchSuggestions = computed(() => {
     .filter(
       (p) => p.name.toLowerCase().includes(query) || p.description.toLowerCase().includes(query),
     )
-    .slice(0, 5) // Limit to 5 suggestions
+    .slice(0, 5)
 })
 
 const handleSearchInput = () => {

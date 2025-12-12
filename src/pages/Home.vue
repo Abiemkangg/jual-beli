@@ -1,10 +1,10 @@
 <template>
   <div>
-    <!-- HERO SECTION -->
+    
     <section class="relative bg-gradient-to-br from-blue-50 to-white py-8 md:py-12">
       <div class="container mx-auto px-6">
         <div class="grid md:grid-cols-2 gap-12 items-center">
-          <!-- LEFT CONTENT -->
+
           <div class="mt-0 md:-mt-8">
             <h1
               class="text-4xl md:text-5xl lg:text-6xl font-bold text-[#0F2A5F] mb-4 leading-tight"
@@ -116,7 +116,7 @@
               <div
                 class="absolute bottom-8 right-8 bg-[#0F2A5F] text-white px-6 py-3 rounded-full shadow-xl"
               >
-                <p class="text-sm font-semibold">✨ Premium Quality Frozen Food</p>
+                <p class="text-sm font-semibold">Premium Quality Frozen Food</p>
               </div>
             </div>
           </div>

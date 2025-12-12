@@ -81,5 +81,5 @@ export const products = [
     image: '/foto/cireng-pedas.jpeg',
     description:
       'Cireng pedas dengan bumbu khas Indonesia yang menggugah selera, 100% tepan tapioka pengawet.',
-  },
+  }
 ]
