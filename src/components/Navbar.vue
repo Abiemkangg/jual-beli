@@ -1,19 +1,19 @@
 <template>
   <nav class="bg-[#0F2A5F] shadow-md sticky top-0 z-50">
-    <div class="container mx-auto px-6 flex items-center justify-between h-20">
+    <div class="container mx-auto px-4 md:px-6 flex items-center justify-between h-16 md:h-20">
       <!-- LOGO -->
-      <router-link to="/" class="flex items-center gap-4 group">
+      <router-link to="/" class="flex items-center gap-2 md:gap-4 group">
         <div
-          class="bg-[#FFB83D] p-3 rounded-xl shadow-lg group-hover:scale-110 transition-transform"
+          class="bg-[#FFB83D] p-2 md:p-3 rounded-lg md:rounded-xl shadow-lg group-hover:scale-110 transition-transform"
         >
-          <Snowflake class="w-8 h-8 text-[#0F2A5F]" />
+          <Snowflake class="w-5 h-5 md:w-8 md:h-8 text-[#0F2A5F]" />
         </div>
 
         <div class="flex flex-col">
-          <span class="text-3xl font-bold text-white leading-none">
+          <span class="text-lg md:text-2xl lg:text-3xl font-bold text-white leading-none">
             Frozen<span class="text-[#FFB83D]">Fresh</span>
           </span>
-          <span class="text-sm text-blue-200"> Premium Frozen Food </span>
+          <span class="text-xs md:text-sm text-blue-200 hidden sm:block"> Premium Frozen Food </span>
         </div>
       </router-link>
 
@@ -62,9 +62,9 @@
       </div>
 
       <!-- MOBILE MENU BUTTON -->
-      <button class="lg:hidden text-white" @click="isOpen = !isOpen">
-        <Menu v-if="!isOpen" class="w-7 h-7" />
-        <X v-else class="w-7 h-7" />
+      <button class="lg:hidden text-white p-2" @click="isOpen = !isOpen">
+        <Menu v-if="!isOpen" class="w-6 h-6" />
+        <X v-else class="w-6 h-6" />
       </button>
     </div>
 
@@ -130,7 +130,6 @@ const navLinks = [
   { name: 'Contact', path: '/contact' },
   { name: 'FaQ', path: '/faq' },
   { name: 'Orders', path: '/orders' },
-  { name: 'AboutMe', path: '/AboutMe' },
 ]
 
 // Update cart count

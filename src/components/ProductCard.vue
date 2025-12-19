@@ -4,11 +4,11 @@
   >
     <!-- GAMBAR -->
     <div class="relative">
-      <img :src="image" alt="product image" class="w-full h-48 object-cover" />
+      <img :src="image" alt="product image" class="w-full h-40 sm:h-48 md:h-52 object-cover" />
       <!-- CATEGORY BADGE -->
       <span
         :class="[
-          'absolute top-3 left-3 px-3 py-1 rounded-full text-xs font-semibold',
+          'absolute top-2 left-2 md:top-3 md:left-3 px-2 py-0.5 md:px-3 md:py-1 rounded-full text-xs font-semibold',
           categoryColor,
         ]"
       >
@@ -16,18 +16,18 @@
       </span>
     </div>
 
-    <div class="p-5">
+    <div class="p-3 sm:p-4 md:p-5">
       <!-- NAMA -->
-      <h2 class="text-xl font-semibold text-[#0F2A5F] mb-2">
+      <h2 class="text-base sm:text-lg md:text-xl font-semibold text-[#0F2A5F] mb-1 md:mb-2">
         {{ name }}
       </h2>
 
       <!-- HARGA -->
-      <p class="text-lg font-bold text-[#FFB83D] mb-4">Rp {{ price.toLocaleString() }}</p>
+      <p class="text-base sm:text-lg font-bold text-[#FFB83D] mb-3 md:mb-4">Rp {{ price.toLocaleString() }}</p>
 
       <router-link
         :to="`/product/${id}`"
-        class="flex items-center justify-center gap-2 bg-[#0F2A5F] text-white py-3 rounded-full font-medium hover:bg-[#0d2350] transition"
+        class="flex items-center justify-center gap-2 bg-[#0F2A5F] text-white py-2 md:py-3 rounded-full font-medium text-sm md:text-base hover:bg-[#0d2350] transition"
       >
         <ShoppingCart class="w-4 h-4" />
         Tambah
